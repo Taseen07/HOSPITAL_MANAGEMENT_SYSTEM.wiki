@@ -1,18 +1,17 @@
-Meeting Agenda 1
 
-Date/Location: 18-August-2023 at 10:00 pm in Google Meet
+**Date/Location:** 18-August-2023 at 10:00 pm in Google Meet
 
-Information Updates/Reminders
+**Information Updates/Reminders**
 
-=============================
+===================================
 *	The next 8-9 weeks, we are going to work on a hospital management website.
 
 
 *	Everyone should be able to use Git, GitHub Wiki, Trello, and Slack.
 
-Decisions Needed
+**Decisions Needed**
 
-================
+============================
 
 *	Decision about the programming language that the team will use in the project.
 
@@ -23,9 +22,9 @@ Decisions Needed
 
 
 
-General Items
+**General Items**
 
-=============
+====================
 
 *	To create this project, we need a Trello board and team also. All the details of this project will be posted here. From the group, one member must create and invite other team members of the group.
 
