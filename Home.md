@@ -1,0 +1,1 @@
+Welcome to the HOSPITAL_MANAGEMENT_SYSTEM wiki!
