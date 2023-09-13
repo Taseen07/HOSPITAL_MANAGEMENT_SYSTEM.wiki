@@ -1,0 +1,103 @@
+The recommended coding standards for Python are provided by a document called PEP 8, which stands for Python Enhancement Proposal 8. PEP 8 is considered the de facto code style guide for Python and is widely followed by the Python community. It covers various aspects of coding style and best practices, including naming conventions, indentation, line length, comments, and more. Here are some key points from PEP 8:
+
+<b>1. Naming Conventions:</b> Use lowercase letters and underscores for variable and function names. Class names should use CamelCase. Use all capital letters with underscores separating words.
+Example: 
+Variable name & function name: lower_case_with_underscores, my_name
+Class name: CamelCase, ClassName, SoftwareEngineering, MyClass.
+
+2. Indentation: Use 4 spaces for indentation. Avoid tabs.
+Example: 
+
+<b>Correct:</b>
+
+Aligned with opening delimiter.
+
+ foo = long_function_name(var_one, var_two,
+                          var_three, var_four)
+
+Add 4 spaces (an extra indentation level) to distinguish arguments from the rest.
+
+ def long_function_name(
+         var_one, var_two, var_three,
+         var_four):
+     print(var_one)
+
+Hanging indents should add a level.
+
+ foo = long_function_name(
+     var_one, var_two,
+     var_three, var_four)
+
+<b>Wrong:</b>
+
+Arguments on the first line are forbidden when not using vertical alignment.
+
+ foo = long_function_name(var_one, var_two,
+     var_three, var_four)
+
+Further indentation is required as indentation is not distinguishable.
+
+ def long_function_name(
+     var_one, var_two, var_three,
+     var_four):
+     print(var_one)
+
+The 4-space rule is optional for continuation lines.
+
+
+<b>Optional:</b>
+
+Hanging indents *may* be indented to other than 4 spaces.
+
+ foo = long_function_name(
+   var_one, var_two,
+   var_three, var_four)
+
+<b>Indentation rule for “if”:</b>
+
+No extra indentation.
+
+ if (this_is_one_thing and
+     that_is_another_thing):
+     do_something()
+
+<b>3. Line Length:</b> Limit lines to a maximum of 79 characters. This helps improve readability.
+
+<b>4. Comments and Docstrings:</b> Explain the code's functionality using clear and concise comments. Documentation strings (a.k.a. “docstrings”)  formatting guidelines:
+
+<b>Multiple lines:</b>
+
+ """This is for multiple-line comments.
+ Make sure your comment is meaningful.
+ """
+<b>Single line:</b>
+
+ """Return an ex-parrot."""
+
+<b>5. Blank Lines:</b> Use blank lines to separate logical code sections and improve readability.
+
+<b>6. Imports:</b> Import modules on separate lines and avoid using wildcard imports.
+Example: 
+
+
+<b>Correct:</b>
+
+ import os
+ import sys
+
+<b>Wrong:</b>
+
+ import sys, os
+
+It’s okay to say this, though:
+
+<b>Correct:</b>
+
+ from subprocess import Popen, PIPE
+
+<b>7. Follow Best Practices:</b>  Principles like DRY (Don't Repeat Yourself) and KISS (Keep It Simple, Stupid) when writing the code.
+
+These coding standards help improve code readability, maintainability, and collaboration within the Python community. Following these guidelines allows anyone to write cleaner and more consistent Python code.
+
+For more information: Pep8 Style Guide: [PEP 8 – Style Guide for Python Code | peps.python.org](https://peps.python.org/pep-0008/)
+
