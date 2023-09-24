@@ -1,4 +1,4 @@
-**Date/Location:** 18-September-2023 at 10:00 pm in Discord
+**Date/Location:** 21-09-2023 at 10:00 pm in Discord
 
 **Information Updates/Reminders**
 
